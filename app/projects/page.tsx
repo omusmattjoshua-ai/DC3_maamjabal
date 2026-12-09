@@ -3,7 +3,6 @@ import Link from "next/link";
 import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
-  title: "Projects | Matt",
 };
 
 export default function ProjectsPage() {
